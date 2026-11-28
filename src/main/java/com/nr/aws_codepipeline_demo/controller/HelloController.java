@@ -8,7 +8,7 @@ public class HelloController {
 
     @GetMapping("/")
     public String hello() {
-        return "Hello Naruto World from Spring Boot on AWS!";
+        return "Hello from Naruto Uzumaki to World from Spring Boot on AWS!";
     }
 
     @GetMapping("/version")
